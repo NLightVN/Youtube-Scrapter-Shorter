@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>YouTube Viral Scraper</title>
+  <style>
+    body { width: 650px; font-family: Arial, sans-serif; padding: 10px; }
+    h1 { font-size: 16px; text-align: center; }
+    .controls { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .controls label { font-size: 14px; }
+    .controls input { width: 80px; padding: 5px; }
+    .controls button { flex-grow: 1; padding: 10px; font-size: 14px; cursor: pointer; }
+    #stopButton { display: none; background-color: #d9534f; color: white; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    th { background-color: #f2f2f2; }
+    th:nth-child(1) { width: 5%; } /* STT */
+    th:nth-child(2) { width: 45%; } /* Tiêu đề */
+    th:nth-child(3) { width: 18%; } /* Viral Score */
+    th:nth-child(4) { width: 16%; } /* Lượt xem */
+    th:nth-child(5) { width: 16%; } /* Lượt Sub */
+    a { text-decoration: none; color: #065fd4; }
+    a:hover { text-decoration: underline; }
+    #status { text-align: center; margin-top: 10px; font-style: italic; color: #555; }
+  </style>
+</head>
+<body>
+  <h1>YouTube Viral Scraper & Sorter</h1>
+  <p>Hãy chắc chắn bạn đang ở trang kết quả tìm kiếm YouTube và đã cài đặt vidIQ.</p>
+  <div class="controls">
+    <label for="maxVideos">Quét tối đa:</label>
+    <input type="number" id="maxVideos" value="100" min="10">
+    <span>video</span>
+    <button id="startButton">Bắt đầu quét & Sắp xếp</button>
+    <button id="stopButton">Dừng</button>
+  </div>
+  <div id="status">Nhấn "Bắt đầu" để quét...</div>
+  <div id="resultsTable"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Viral Scraper & Sorter",
+  "version": "1.1",
+  "description": "Quét và sắp xếp kết quả tìm kiếm YouTube theo điểm viral (view^2/sub). Yêu cầu cài đặt vidIQ.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+      },
+    "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/results?*"],
+      "js": ["content.js"]
+    }
+  ]
+}
